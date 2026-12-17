@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T14:35:47Z",
+  "generated_at": "2026-12-17T14:37:17Z",
   "installation_id": "3cf149f8-02db-405f-ab01-3ace1c8e61c1",
   "integrity_flags": [],
-  "log_head_hash": "69cdf2efbe93401d5f17ee7344984ff5812bef3c41ccdca92aaf4684efe1c4c7",
-  "log_head_seq": 55,
-  "previous_commit": "f0f07471d594f32854ea6bb10f7ce591fe0d928d",
-  "previous_snapshot_hash": "06168f6478ec18f92949c43dc962c62a4f504d23a18a67f087a755ab11825d5a",
+  "log_head_hash": "499a909b0fbb83b5a0fead7ecea7827011aba0269949e93e379ae5d27a92745e",
+  "log_head_seq": 56,
+  "previous_commit": "10d973c04974f3fa361eee1395788e8caed9e7c6",
+  "previous_snapshot_hash": "8a476c5df0474af85915ea03afae94c1be481dddda77c286dbd2251090c7c5cb",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "10639f37-2ea1-4886-b3c2-95da42fed8dd",
+  "snapshot_id": "b9a5e4ab-3d78-41f4-a014-d0c2e1fc4647",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -358,9 +358,12 @@
           },
           {
             "activity_id": "m3-mixin",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m3-order-mro",
@@ -423,7 +426,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 9,
+        "activities_passed": 10,
         "activities_total": 15,
         "best_assessment": null,
         "module_id": "m3-inheritance"
@@ -735,7 +738,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 215
+    "xp_total": 221
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
@@ -746,6 +749,7 @@
     "work/m2-encapsulation/m2-safe-account.py",
     "work/m2-encapsulation/m2-temperature.py",
     "work/m3-inheritance/m3-fix-super.py",
+    "work/m3-inheritance/m3-mixin.py",
     "work/m3-inheritance/m3-payroll.py"
   ]
 }
